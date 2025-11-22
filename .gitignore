@@ -139,6 +139,11 @@ dmypy.json
 # JetBrains
 .idea/
 
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
 # Data & Models
 *.h5
 *.tar
@@ -160,3 +165,7 @@ data_preparation/skeleton_testing/test_conversion_output/
 
 # Aim logging
 .aim
+
+# Claude Code
+.claude/
+CLAUDE.md

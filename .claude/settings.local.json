@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python data_preparation/inspect_data_integrity.py:*)",
+      "Bash(python data_preparation/inspect_npz_skeleton.py:*)",
+      "Bash(python:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
